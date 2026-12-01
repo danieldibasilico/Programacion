@@ -143,14 +143,15 @@ public class Main {
 
                     break;
                 case 6:
-
+                        System.out.println("Has salido");
                     break;
 
                 default:
+                    System.out.println("Error");
                     break;
             }
 
-        } while (opcion != 7);
+        } while (opcion != 6);
 
     }
 }
