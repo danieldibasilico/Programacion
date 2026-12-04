@@ -16,9 +16,19 @@ public class Ordenador {
             this.disponible = true;
         }
 
+        public Ordenador(int codigo, String marca, String modelo) {
+            this.codigo = codigo;
+            this.marca = marca;
+            this.modelo = modelo;
+        }
+
         @Override
         public String toString() {
             return "Ordenador [codigo=" + codigo + ", marca=" + marca + ", modelo=" + modelo + ", disponible="
                     + disponible + "]";
+        }
+
+        public int getCodigo() {
+            return codigo;
         }
 }
