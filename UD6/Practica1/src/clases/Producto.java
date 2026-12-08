@@ -5,13 +5,13 @@ public class Producto {
     private String codigoBarras;
     private String nombre;
     private String marca;
-    private int cantidad;
+    private String cantidad;
     private String categoria;
-    private String[] ingredientes;
-    private char nutriScore;
+    private String ingredientes;
+    private String nutriScore;
 
-    public Producto(String codigoBarras, String nombre, String marca, int cantidad, String categoria,
-            String[] ingredientes, char nutriScore) {
+    public Producto(String codigoBarras, String nombre, String marca, String cantidad, String categoria,
+            String ingredientes, String nutriScore) {
         this.codigoBarras = codigoBarras;
         this.nombre = nombre;
         this.marca = marca;
