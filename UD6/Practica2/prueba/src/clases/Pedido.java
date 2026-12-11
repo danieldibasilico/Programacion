@@ -4,21 +4,21 @@ import java.time.LocalDate;
 
 public class Pedido {
     private int numero;
-    private Cliente cliente;
+    private Producto cliente;
     private LocalDate fecha;
     private LineaPedido[] lineaPedido;
     private int numLineas;
     private final int TOTAL = 10;
     private static int contador = 0;
 
-    public Pedido(Cliente cliente) {
+    public Pedido(Producto cliente) {
         this.numero = contador++;
         this.cliente = cliente;
         this.fecha = LocalDate.now();
         this.lineaPedido = new LineaPedido[TOTAL];
     }
 
-    public Pedido(Cliente cliente, LocalDate fecha) {
+    public Pedido(Producto cliente, LocalDate fecha) {
         this.numero = contador++;
         this.cliente = cliente;
         this.fecha = fecha;
@@ -36,7 +36,7 @@ public class Pedido {
             }
         }
         for (int i = 0; i < lineaPedido.length; i++) {
-            if (lineaPedido[i] != null) {
+            if (lineaPedido[i] == null) {
                 lineaPedido[numLineas++] = new LineaPedido(producto, cantiad);
                 return true;
             }
