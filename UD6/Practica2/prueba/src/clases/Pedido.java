@@ -4,21 +4,21 @@ import java.time.LocalDate;
 
 public class Pedido {
     private int numero;
-    private Producto cliente;
+    private Cliente cliente;
     private LocalDate fecha;
     private LineaPedido[] lineaPedido;
     private int numLineas;
     private final int TOTAL = 10;
     private static int contador = 0;
 
-    public Pedido(Producto cliente) {
+    public Pedido(Cliente cliente) {
         this.numero = contador++;
         this.cliente = cliente;
         this.fecha = LocalDate.now();
         this.lineaPedido = new LineaPedido[TOTAL];
     }
 
-    public Pedido(Producto cliente, LocalDate fecha) {
+    public Pedido(Cliente cliente, LocalDate fecha) {
         this.numero = contador++;
         this.cliente = cliente;
         this.fecha = fecha;
@@ -28,7 +28,7 @@ public class Pedido {
     public boolean ayadirProducto(Producto producto, int cantiad) {
 
         for (LineaPedido p : lineaPedido) {
-            if (lineaPedido != null) {
+            if (lineaPedido == null) {
                 if (p.tieneProducto(null)) {
                     p.incrementarCantidad(cantiad);
                     return true;
@@ -64,7 +64,8 @@ public class Pedido {
     public double calcularSubtotal() {
         double subtotal = 0;
         for (LineaPedido l : lineaPedido) {
-            subtotal += l.calcularSubtotal();
+            if (l != null)
+                subtotal += l.calcularSubtotal();
 
         }
         return subtotal;
@@ -74,7 +75,8 @@ public class Pedido {
     public double calcularTotal() {
         double total = 0;
         for (LineaPedido l : lineaPedido) {
-            total += l.calcularTotal();
+            if (l != null)
+                total += l.calcularTotal();
 
         }
 

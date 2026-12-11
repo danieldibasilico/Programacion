@@ -10,7 +10,7 @@ public class DAOProductos {
 
     public static Producto[] devolverProductos() {
 
-        if (productos != null) {
+        if (productos == null) {
             // crear array
             int contador = 0;
             productos = new Producto[MAX];
