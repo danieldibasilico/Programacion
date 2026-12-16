@@ -1,12 +1,12 @@
 package clases;
 
-public class Producto {
+public class Producto_practica2 {
     private String codigo;
     private String nombre;
     private double precio;
     private int tipoIva;
 
-    public Producto(String codigo, String nombre, double precio, int iva) {
+    public Producto_practica2(String codigo, String nombre, double precio, int iva) {
         this.codigo = codigo;
         this.nombre = nombre;
         this.precio = precio;
@@ -62,7 +62,7 @@ public class Producto {
             return false;
         if (getClass() != obj.getClass())
             return false;
-        Producto other = (Producto) obj;
+        Producto_practica2 other = (Producto_practica2) obj;
         if (codigo == null) {
             if (other.codigo != null)
                 return false;

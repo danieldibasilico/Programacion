@@ -25,7 +25,7 @@ public class Pedido {
         this.lineaPedido = new LineaPedido[TOTAL];
     }
 
-    public boolean ayadirProducto(Producto producto, int cantiad) {
+    public boolean ayadirProducto(Producto_practica2 producto, int cantiad) {
 
         for (LineaPedido p : lineaPedido) {
             if (lineaPedido == null) {

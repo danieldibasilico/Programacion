@@ -2,15 +2,15 @@ package clases;
 
 public class LineaPedido {
 
-    private Producto producto;
+    private Producto_practica2 producto;
     private int cantidad;
 
-    public LineaPedido(Producto producto, int cantiad) {
+    public LineaPedido(Producto_practica2 producto, int cantiad) {
         this.producto = producto;
         this.cantidad = cantiad;
     }
 
-    public Producto getProducto() {
+    public Producto_practica2 getProducto() {
         return producto;
     }
 
