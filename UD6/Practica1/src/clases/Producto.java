@@ -23,10 +23,9 @@ public class Producto {
 
     @Override
     public String toString() {
-        return "Producto [codigoBarras=" + codigoBarras + ", nombre=" + nombre + ", marca=" + marca + ", cantidad="
-                + cantidad + ", categoria=" + categoria + ", ingredientes=" + ingredientes + ", nutriScore="
-                + nutriScore + ", getClass()=" + getClass() + ", hashCode()=" + hashCode() + ", toString()="
-                + super.toString() + "]";
+        return "PRODUCTO. \nCodigo de barras:" + codigoBarras + " nombre:" + nombre + " marca:" + marca + " cantidad:"
+                + cantidad + " categoria:" + categoria + " ingredientes:" + ingredientes + " nutriScore:"
+                + nutriScore;
     }
 
     public String getCodigoBarras() {

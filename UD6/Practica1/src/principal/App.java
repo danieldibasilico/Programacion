@@ -14,8 +14,8 @@ public class App {
         GestorProductos gestorProductos = new GestorProductos();
         String opcion = "";
         for (int i = 0; i < 5; i++) {
-            gestorProductos.altaProducto(("2000" + i), ("Nombre:" + i), ("Marca:" + i), ("Cantidad:" + i),
-                    ("Categoria:" + i), ("Ingrediente:" + i), ("Nutriscore:" + i));
+            gestorProductos.altaProducto(("2000" + i), ("Nombre" + i), ("Marca" + i), ("Cantidad" + i),
+                    ("Categoria" + i), ("Ingrediente" + i), ("Nutriscore" + i));
         }
 
         do {

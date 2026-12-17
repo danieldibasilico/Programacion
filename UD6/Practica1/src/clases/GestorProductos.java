@@ -98,4 +98,9 @@ public class GestorProductos {
         return numProductos;
     }
 
+    @Override
+    public String toString() {
+        return "roductos=" + Arrays.toString(productos);
+    }
+
 }
